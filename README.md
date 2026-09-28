@@ -1,6 +1,7 @@
 # 🐇 HareBrain 🧠
 ### *The Complete Hare Apparent MTG Token & Trigger Calculator*
 
+https://harebrain.win
 ---
 
 ## 🧐 What is This?
